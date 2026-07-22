@@ -1,0 +1,51 @@
+Machine Learning Basics
+========================
+
+Chapter 1: What is Machine Learning?
+
+Machine learning is a subset of artificial intelligence that enables computer systems to learn and improve from experience without being explicitly programmed. Instead of following pre-defined rules, ML algorithms identify patterns in data and make decisions based on those patterns.
+
+There are three main types of machine learning:
+
+1. Supervised Learning
+Supervised learning uses labeled training data to learn a mapping from inputs to outputs. Common algorithms include linear regression, decision trees, random forests, support vector machines, and neural networks. Applications include email spam detection, image classification, and price prediction.
+
+2. Unsupervised Learning
+Unsupervised learning finds hidden patterns in data without labeled examples. Key techniques include clustering (K-means, hierarchical), dimensionality reduction (PCA, t-SNE), and association rule mining. Use cases include customer segmentation, anomaly detection, and feature learning.
+
+3. Reinforcement Learning
+Reinforcement learning trains agents to make sequential decisions by rewarding desired behaviors and penalizing undesired ones. The agent explores an environment, receives feedback, and optimizes its policy over time. Applications include game playing (AlphaGo), robotics, and autonomous driving.
+
+Chapter 2: The ML Pipeline
+
+A typical machine learning workflow consists of:
+
+Data Collection: Gather relevant, high-quality data from various sources.
+Data Preprocessing: Clean, normalize, and transform raw data. Handle missing values and outliers.
+Feature Engineering: Select and create informative features that help the model learn.
+Model Selection: Choose appropriate algorithms based on the problem type and data characteristics.
+Training: Fit the model to training data, adjusting parameters to minimize error.
+Evaluation: Assess performance on held-out test data using metrics like accuracy, precision, recall, F1, and AUC-ROC.
+Deployment: Integrate the trained model into production systems for real-time predictions.
+Monitoring: Track model performance over time and retrain when data drift occurs.
+
+Chapter 3: Deep Learning
+
+Deep learning uses neural networks with multiple hidden layers to learn hierarchical representations of data. Key architectures include:
+
+- Convolutional Neural Networks (CNNs): Excel at image and video processing
+- Recurrent Neural Networks (RNNs) and LSTMs: Handle sequential data like text and time series
+- Transformers: Power modern NLP with self-attention mechanisms (BERT, GPT, T5)
+- Generative Adversarial Networks (GANs): Generate realistic synthetic data
+
+Deep learning requires large datasets and significant computational resources but achieves state-of-the-art results across many domains.
+
+Chapter 4: Key Concepts
+
+Overfitting: When a model learns training data too well, including noise, and fails to generalize to new data. Regularization techniques (L1/L2, dropout, early stopping) help prevent this.
+
+Bias-Variance Tradeoff: Models with high bias underfit (too simple), while models with high variance overfit (too complex). Finding the right balance is crucial.
+
+Cross-Validation: A technique to assess model generalization by training on subsets of data and validating on held-out folds. K-fold cross-validation is the most common approach.
+
+Transfer Learning: Reusing a pre-trained model on a new but related task, dramatically reducing training time and data requirements. This is especially powerful in deep learning.

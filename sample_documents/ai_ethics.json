@@ -1,0 +1,61 @@
+[
+  {
+    "topic": "Transparency",
+    "principle": "AI systems should be explainable and their decision-making processes understandable to users and stakeholders.",
+    "guidelines": [
+      "Document model architecture, training data sources, and known limitations",
+      "Provide clear explanations for AI-generated recommendations",
+      "Maintain audit trails for automated decisions affecting individuals"
+    ]
+  },
+  {
+    "topic": "Fairness",
+    "principle": "AI systems must treat all individuals and groups equitably, avoiding discriminatory outcomes.",
+    "guidelines": [
+      "Audit training data for representation bias across demographic groups",
+      "Test models for disparate impact before deployment",
+      "Implement fairness metrics and regular bias assessments",
+      "Establish processes for addressing identified bias"
+    ]
+  },
+  {
+    "topic": "Privacy",
+    "principle": "AI systems must protect personal data and respect user privacy rights.",
+    "guidelines": [
+      "Minimize data collection to what is strictly necessary",
+      "Apply differential privacy techniques when training on sensitive data",
+      "Implement data anonymization and secure storage practices",
+      "Comply with GDPR, CCPA, and other applicable privacy regulations"
+    ]
+  },
+  {
+    "topic": "Accountability",
+    "principle": "Organizations deploying AI must take responsibility for system outcomes and impacts.",
+    "guidelines": [
+      "Designate responsible AI officers or governance committees",
+      "Establish clear escalation paths for AI-related incidents",
+      "Conduct regular impact assessments for high-risk AI applications",
+      "Maintain human oversight for critical decisions"
+    ]
+  },
+  {
+    "topic": "Safety",
+    "principle": "AI systems should be safe, robust, and resilient to adversarial attacks and unexpected inputs.",
+    "guidelines": [
+      "Implement input validation and output filtering",
+      "Test for adversarial vulnerabilities and edge cases",
+      "Design fail-safe mechanisms for high-stakes applications",
+      "Monitor for model drift and performance degradation in production"
+    ]
+  },
+  {
+    "topic": "Environmental Impact",
+    "principle": "AI development and deployment should minimize environmental footprint.",
+    "guidelines": [
+      "Track and report energy consumption of model training and inference",
+      "Prefer efficient model architectures and distillation techniques",
+      "Use renewable energy sources for compute infrastructure where possible",
+      "Consider carbon cost in model selection decisions"
+    ]
+  }
+]
